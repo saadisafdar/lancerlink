@@ -76,7 +76,6 @@ cuda/
 # =========================
 # IDEs & Editors
 # =========================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -100,3 +99,11 @@ htmlcov/
 *.log
 *.tmp
 *.bak
+
+# =========================
+# LancerLink Database
+# =========================
+lancerlink.db
+
+config.bat
+node_modules
